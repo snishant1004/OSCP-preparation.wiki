@@ -1,0 +1,20 @@
+This is the first step after the installation and setup. I am using Tryhackme and focusing on Linux privilege escalation.
+# what is privilege escalation?
+PE basically means going from lower permission level to the highest permission level (root). Simply, it means to gain access to those files, accounts or shells which you are not supposed to get with your limited permissions. 
+
+PE starts with enumerating the targeted machines. so the question that comes to mind, what is Enumeration?
+Enumeration is the first step to gain access to any system. It basically means getting the necessary information about the system and check for loopholes.
+There are few basic commands in Linux that can help to gain information about system.
+
+1. **hostname**
+### it will return the hostname of targeted machine. You can change the hostname of a system by modifying the entries in /etc/hostname file but sometimes it can give more valuable information like the server role in an organization based on its name like production, staging and so on.
+2. **uname -a**
+this command will give you information about running kernel version. This can be useful while searching for any potential vulnerabilities based on kernel version.
+3. **/proc/version**
+The proc file system on linux is useful and it gives information about the processes on linux. This command is visible on almost all flavours of linux. /proc/version gives you info about Kernel version and additional information like compilers like gcc are installed or not.
+4. */etc/issue*
+This file again gives you information about the operating system. Though, all the files containing system information can be customized or modified but its good to have a look on these. 
+5. *ps command*
+ps command will give you all the information about running process on linux including the terminal, CPU utilization, PID and so on.
+ps -a :- to check for all process
+ps -axfj-- view process tree. 
