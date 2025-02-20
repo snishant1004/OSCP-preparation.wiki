@@ -19,4 +19,11 @@ _ps -axfj-- view process tree._
 _ls -l_ it will show the long list.
 _ls -lrt_ it will show you the list with the permissions owner info all files and directories
 _ls -la_ it will display the long list including the hidden files in that directories. hidden files are represented with .. in front of file name. 
+9. **id**: id command is used to get information about any user on Linux machines. 
+10. **/etc/passwd**: display the information about user's password, their group and the shells they are allowed to work on. 
+11. **history**: history command will give you a list of commands already being executed on server, and sometimes can display username or password as well.
+12. **ifconfig**: this will give you information about ip address, ethernet ports, network interfaces and so on.
+13. **ip route**: ip route will give the information for all the available routes on the server.
+
+
 
